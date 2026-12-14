@@ -231,3 +231,8 @@ also included in our repository in the `COPYING.LESSER` file.
 The bsc binaries (i.e. all code inside of the `cmd` directory) is licensed under the
 [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html), also
 included in our repository in the `COPYING` file.
+
+### Optional wallet risk screening
+
+See [Webacy wallet screening](docs/webacy-wallet-screening.md) for the opt-in
+BSC address screening JSON-RPC API and its security considerations.
